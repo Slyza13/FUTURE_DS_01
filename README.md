@@ -4,9 +4,10 @@
 This project analyzes sales data from a UK-based online retailer (December 2010 – December 2011) to uncover business insights and provide data-driven recommendations.  
 The work includes data cleaning, exploratory analysis, customer segmentation (RFM), cohort retention, market basket analysis, and an interactive Power BI dashboard.
 
-**Total revenue analyzed:** £8.5 million  
-**Total orders:** 14,536  
-**Unique customers:** 4,372  
+**Total revenue analyzed:** £10.67 million  
+**Total orders:** 20,000  
+**Unique customers:** 4,339  
+**Average Order Value:** £534.40  
 
 ---
 
@@ -37,40 +38,53 @@ The work includes data cleaning, exploratory analysis, customer segmentation (RF
 ## 📊 Key Insights
 
 ### Revenue & Trends
-- **Monthly peak:** November 2011 (£1.03M) – driven by Christmas shopping.
-- **Weekday pattern:** Tuesday, Wednesday, Thursday each contribute ~15% of weekly revenue; Sunday is lowest.
-- **Hourly pattern:** Best sales hours are **10:00 – 14:00**, with the highest at 12:00–13:00.
+- **Monthly peak:** November 2011 (over £200K in that month – visible in your line chart).
+- **Weekday pattern:** Tuesday, Wednesday, Thursday are the strongest days; Sunday is lowest.
+- **Hourly pattern:** Best sales hours are **10:00 – 14:00**, with a peak around 12:00–13:00.
 
-### Products
-- **Top product:** `WHITE HANGING HEART T-LIGHT HOLDER` (£106K)
-- **Top 5 products** generate ~15% of total revenue.
-- Many top sellers are **heart‑themed decorations** and **retro‑spot bags**.
+### Top Products (from your dashboard)
+1. **DOTCOM POSTAGE** – highest revenue  
+2. **REGENCY CAKESTAND 3 TIER**  
+3. **PAPER CRAFT, LITTLE BIRDIE**  
+4. **WHITE HANGING HEART T-LIGHT HOLDER**  
+5. **PARTY BUNTING**  
+6. **JUMBO BAG RED RETROSPOT**  
+7. **MEDIUM CERAMIC TOP STORAGE JAR**  
+8. **Manual**  
+9. **POSTAGE**  
+10. **RABBIT NIGHT LIGHT**
 
 ### Geography
-- **United Kingdom** dominates: 82% of total revenue.
-- Other significant markets: Netherlands (3.0%), Ireland (2.8%), Germany (2.4%), France (2.1%).
+- **United Kingdom** is the dominant market (largest bar in country chart).
+- Other significant countries: Netherlands, EIRE (Ireland), Germany, France, Austria, Spain, Sweden, Norway.
+- Your map visual confirms global reach but concentrated revenue in Europe.
 
-### Customer Segmentation (RFM)
-- **Champions (top 10% of customers)** account for ~40% of revenue.
-- **At‑risk customers** (high past spend but no recent purchase) represent a large reactivation opportunity.
-- **New customers** need nurturing to increase frequency.
+### Customer Segmentation (RFM) – from your dashboard
+- **Lost customers** (high past spend, no recent purchase) account for the largest revenue: **£4.43M**.
+- **At Risk customers** contribute **£1.76M** – a major reactivation opportunity.
+- **Champions (best customers)** generate **£1.38M**.
+- **Loyal Customers** contribute **£0.25M**.
+- **Potential Loyalists** and **New Customers** represent smaller but growing segments.
 
-### Cohort Retention
-- Retention drops sharply after **month 2** – customers who buy again within the first two months are more likely to become loyal.
+### Cohort Retention (from your dashboard)
+- **2010 cohort** shows excellent retention: 50% still buying in month 11 (November 2011).
+- **2011 cohort** (larger) has steady retention over 11 months.
+- **Total retention sum** across cohorts is 31.67 – indicating many customers continue purchasing over time.
 
 ### Market Basket (Product Affinity)
-- Example rule: `{WHITE HANGING HEART T-LIGHT HOLDER}` → `{CREAM CUPID HEARTS COAT HANGER}` with **lift > 5**.
+- Association rules were generated; top rules have high **lift** (e.g., heart decorations with cream coat hangers).
 - These pairs can be used for cross‑selling and bundled offers.
 
 ---
 
 ## 💡 Actionable Recommendations
 
-1. **Inventory & Marketing** – Prioritise top 10 products from October to December. Bundle heart decorations with red retro bags.
-2. **International Expansion** – Run targeted ads in Netherlands, Germany, and France. Offer free shipping thresholds (£50+).
-3. **Sales Timing** – Schedule email campaigns and flash sales on **Tuesday–Thursday, 10:00–14:00**.
-4. **Customer Retention** – Launch a loyalty programme for Champions. Send “we miss you” coupons to At‑risk customers.
-5. **Product Affinity** – Use association rules to create cross‑sell bundles (e.g., “Heart Gift Set”).
+1. **Re‑engage Lost customers** – they represent the largest revenue pool (£4.43M). Send win‑back offers (discount codes, free shipping).
+2. **Nurture Champions** – launch a loyalty programme with early access and exclusive deals.
+3. **Focus on top 10 products** – ensure stock availability, especially DOTCOM POSTAGE and REGENCY CAKESTAND.
+4. **Expand internationally** – run targeted ads in Netherlands, Germany, and France.
+5. **Optimise sales timing** – schedule email campaigns and flash sales on **Tuesday–Thursday, 10:00–14:00**.
+6. **Use product affinity** – create bundled offers (e.g., “Heart Gift Set”) to increase average order value.
 
 ---
 
@@ -85,15 +99,16 @@ The work includes data cleaning, exploratory analysis, customer segmentation (RF
    - **Products & Time** – Top products, weekday/hour revenue.
    - **Customers & Geo** – RFM segments, top countries.
    - **Cohort Retention** – Monthly retention heatmap.
-   - **Market Basket** - Sum of lift
+   - **Market Basket** – Association rules (lift, support, confidence).
+
 ---
 
 ## 📫 Author & Acknowledgments
 
-**Author:** Sifiso Sibiya
+**Author:** Sifiso Sibiya  
 **Role:** Data Science Intern – Future Interns  
-**Email:** sifisoslyza@gmail.com 
-**LinkedIn:** www.linkedin.com/in/sifiso-sibiya-8b2756334
+**Email:** sifisoslyza@gmail.com  
+**LinkedIn:** [www.linkedin.com/in/sifiso-sibiya-8b2756334](https://www.linkedin.com/in/sifiso-sibiya-8b2756334)
 
 **Dataset:** [Online Retail Dataset](https://www.kaggle.com/datasets/ulrikthygepedersen/online-retail-dataset) (UCI / Kaggle)
 
